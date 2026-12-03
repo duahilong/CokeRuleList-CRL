@@ -1,8 +1,8 @@
 # 名称: Direct.list
 # 描述: 全球直连规则集，包含本地网络、CFNAT和解除封锁的规则
-# 时间: 2026-12-02 17:17
-# 条目: 112766
-# 规则统计: {"DOMAIN": 312, "DOMAIN-SUFFIX": 112364, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
+# 时间: 2026-12-03 21:23
+# 条目: 112778
+# 规则统计: {"DOMAIN": 312, "DOMAIN-SUFFIX": 112376, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
 # 引用:
 #   https://raw.githubusercontent.com/pmkol/easymosdns/rules/china_domain_list.txt
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Direct/Direct.list
@@ -2151,6 +2151,7 @@ DOMAIN-SUFFIX,15ms.com
 DOMAIN-SUFFIX,15scsc.com
 DOMAIN-SUFFIX,15sn.com
 DOMAIN-SUFFIX,15tianqi.com
+DOMAIN-SUFFIX,15tqj.com
 DOMAIN-SUFFIX,15tqw.com
 DOMAIN-SUFFIX,15wkd6i45lq3.com
 DOMAIN-SUFFIX,15xdd.com
@@ -10820,6 +10821,7 @@ DOMAIN-SUFFIX,aiboco.com
 DOMAIN-SUFFIX,aibookba.com
 DOMAIN-SUFFIX,aibreeno.com
 DOMAIN-SUFFIX,aibrm.com
+DOMAIN-SUFFIX,aibsd.com
 DOMAIN-SUFFIX,aibwz.asia
 DOMAIN-SUFFIX,aic707.com
 DOMAIN-SUFFIX,aicai.com
@@ -37433,6 +37435,7 @@ DOMAIN-SUFFIX,gdokpackaging.com
 DOMAIN-SUFFIX,gdolai.com
 DOMAIN-SUFFIX,gdou.com
 DOMAIN-SUFFIX,gdpace.com
+DOMAIN-SUFFIX,gdpass.com
 DOMAIN-SUFFIX,gdpcdz.com
 DOMAIN-SUFFIX,gdpdd.com
 DOMAIN-SUFFIX,gdpengquan.com
@@ -42786,6 +42789,7 @@ DOMAIN-SUFFIX,gzmould.com
 DOMAIN-SUFFIX,gzmpc.com
 DOMAIN-SUFFIX,gzmri.com
 DOMAIN-SUFFIX,gzmstech.com
+DOMAIN-SUFFIX,gzmtr.cc
 DOMAIN-SUFFIX,gzmtr.com
 DOMAIN-SUFFIX,gzmtrticket.com
 DOMAIN-SUFFIX,gzmylike.com
@@ -43394,6 +43398,7 @@ DOMAIN-SUFFIX,haishun.com
 DOMAIN-SUFFIX,haishuokj.com
 DOMAIN-SUFFIX,haishuu.com
 DOMAIN-SUFFIX,haita.io
+DOMAIN-SUFFIX,haita.tv
 DOMAIN-SUFFIX,haitaibrowser.com
 DOMAIN-SUFFIX,haitaichina.com
 DOMAIN-SUFFIX,haitakuajing.com
@@ -45116,6 +45121,7 @@ DOMAIN-SUFFIX,hellogame.net
 DOMAIN-SUFFIX,hellogithub.com
 DOMAIN-SUFFIX,hellogitlab.com
 DOMAIN-SUFFIX,helloglobal.com
+DOMAIN-SUFFIX,hellogroup.com
 DOMAIN-SUFFIX,hellogroup.vip
 DOMAIN-SUFFIX,hellogslb.com
 DOMAIN-SUFFIX,hellohuohu.com
@@ -57144,6 +57150,7 @@ DOMAIN-SUFFIX,jxhyxx.com
 DOMAIN-SUFFIX,jxiaolan.com
 DOMAIN-SUFFIX,jxic.com
 DOMAIN-SUFFIX,jximage.com
+DOMAIN-SUFFIX,jxinplay.com
 DOMAIN-SUFFIX,jxjatv.com
 DOMAIN-SUFFIX,jxjdgy.com
 DOMAIN-SUFFIX,jxjee.com
@@ -66815,6 +66822,7 @@ DOMAIN-SUFFIX,mobwan.com
 DOMAIN-SUFFIX,mocache.com
 DOMAIN-SUFFIX,mocafilm.com
 DOMAIN-SUFFIX,mocartoon.com
+DOMAIN-SUFFIX,mocdn.net
 DOMAIN-SUFFIX,mochafengbao.com
 DOMAIN-SUFFIX,mochateam.com
 DOMAIN-SUFFIX,mochi.website
@@ -70631,6 +70639,7 @@ DOMAIN-SUFFIX,nswscp.com
 DOMAIN-SUFFIX,nswyun.com
 DOMAIN-SUFFIX,nswzs.com
 DOMAIN-SUFFIX,nsxdns.com
+DOMAIN-SUFFIX,nsxdns.net
 DOMAIN-SUFFIX,nsxww.com
 DOMAIN-SUFFIX,nsydt.com
 DOMAIN-SUFFIX,nsynu.com
@@ -78286,6 +78295,7 @@ DOMAIN-SUFFIX,rotom-x.com
 DOMAIN-SUFFIX,rotora-china.com
 DOMAIN-SUFFIX,rotorgroup.com
 DOMAIN-SUFFIX,rouding.com
+DOMAIN-SUFFIX,roudns.com
 DOMAIN-SUFFIX,rouexdmv.com
 DOMAIN-SUFFIX,roujiaosuo.com
 DOMAIN-SUFFIX,roukabz.com
@@ -81731,6 +81741,7 @@ DOMAIN-SUFFIX,shenzheninvestment.com
 DOMAIN-SUFFIX,shenzhenjgw.com
 DOMAIN-SUFFIX,shenzhenlianhua.com
 DOMAIN-SUFFIX,shenzhenmakerfaire.com
+DOMAIN-SUFFIX,shenzhenmc.com
 DOMAIN-SUFFIX,shenzhenshouxin.com
 DOMAIN-SUFFIX,shenzhenshuixie.com
 DOMAIN-SUFFIX,shenzhentong.com
@@ -106106,6 +106117,7 @@ DOMAIN-SUFFIX,yoyojlb.com
 DOMAIN-SUFFIX,yoyokko.com
 DOMAIN-SUFFIX,yoyoogo.com
 DOMAIN-SUFFIX,yoyosc.com
+DOMAIN-SUFFIX,yoyoticket.com
 DOMAIN-SUFFIX,yoyotown.com
 DOMAIN-SUFFIX,yoyou.com
 DOMAIN-SUFFIX,yoytang.com
