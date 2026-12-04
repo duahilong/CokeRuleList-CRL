@@ -1,8 +1,8 @@
 # 名称: Direct.list
 # 描述: 全球直连规则集，包含本地网络、CFNAT和解除封锁的规则
-# 时间: 2026-12-03 21:23
-# 条目: 112778
-# 规则统计: {"DOMAIN": 312, "DOMAIN-SUFFIX": 112376, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
+# 时间: 2026-12-04 10:57
+# 条目: 112780
+# 规则统计: {"DOMAIN": 312, "DOMAIN-SUFFIX": 112378, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
 # 引用:
 #   https://raw.githubusercontent.com/pmkol/easymosdns/rules/china_domain_list.txt
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Direct/Direct.list
@@ -13714,7 +13714,6 @@ DOMAIN-SUFFIX,axfys.com
 DOMAIN-SUFFIX,axhimalayancc.com
 DOMAIN-SUFFIX,axhub.im
 DOMAIN-SUFFIX,axiang.com
-DOMAIN-SUFFIX,axiba66.com
 DOMAIN-SUFFIX,axilone-shunhua.com
 DOMAIN-SUFFIX,axinsur.com
 DOMAIN-SUFFIX,axisfluid.com
@@ -49725,6 +49724,7 @@ DOMAIN-SUFFIX,hzmdch.com
 DOMAIN-SUFFIX,hzmeizhuo.com
 DOMAIN-SUFFIX,hzmest.com
 DOMAIN-SUFFIX,hzmetro.com
+DOMAIN-SUFFIX,hzmetro.net
 DOMAIN-SUFFIX,hzmgdj.com
 DOMAIN-SUFFIX,hzmixc.com
 DOMAIN-SUFFIX,hzmkdq.com
@@ -101279,6 +101279,7 @@ DOMAIN-SUFFIX,xmfls.net
 DOMAIN-SUFFIX,xmfunny.com
 DOMAIN-SUFFIX,xmfxgjzx.com
 DOMAIN-SUFFIX,xmgd.com
+DOMAIN-SUFFIX,xmgdjt.net
 DOMAIN-SUFFIX,xmgouemc.com
 DOMAIN-SUFFIX,xmgps.com
 DOMAIN-SUFFIX,xmgsd.com
@@ -101475,6 +101476,7 @@ DOMAIN-SUFFIX,xn--b0tp7p3met2a.net
 DOMAIN-SUFFIX,xn--bjq584at06c.shop
 DOMAIN-SUFFIX,xn--btvs3aw8fhtbms310k.com
 DOMAIN-SUFFIX,xn--bxyy83e.net
+DOMAIN-SUFFIX,xn--ces58mzziik1c.com
 DOMAIN-SUFFIX,xn--cesw6hd3s99f.com
 DOMAIN-SUFFIX,xn--cesx3oukw29l.com
 DOMAIN-SUFFIX,xn--chq84itwgrb674blm6f.com
