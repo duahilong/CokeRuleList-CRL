@@ -1,8 +1,8 @@
 # 名称: Ai.list
 # 描述: AI服务规则集，包含AI服务
-# 时间: 2026-12-05 03:27
-# 条目: 300
-# 规则统计: {"IP-CIDR": 2, "DOMAIN": 69, "DOMAIN-SUFFIX": 215, "DOMAIN-KEYWORD": 14}
+# 时间: 2026-12-06 03:03
+# 条目: 304
+# 规则统计: {"IP-CIDR": 2, "DOMAIN": 71, "DOMAIN-SUFFIX": 217, "DOMAIN-KEYWORD": 14}
 # 引用:
 #   https://raw.githubusercontent.com/duahilong/CokeRuleList-CRL/refs/heads/main/Coke-AI.List
 #   https://raw.githubusercontent.com/cmliu/ACL4SSR/refs/heads/main/Clash/Gemini.list
@@ -63,6 +63,8 @@ DOMAIN,makersuite.google.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,odc.officeapps.live.com
@@ -261,6 +263,7 @@ DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,openclaw.ai
 DOMAIN-SUFFIX,opencode.ai
@@ -276,6 +279,7 @@ DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sider.ai
