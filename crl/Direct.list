@@ -1,8 +1,8 @@
 # 名称: Direct.list
 # 描述: 全球直连规则集，包含本地网络、CFNAT和解除封锁的规则
-# 时间: 2026-12-10 10:14
-# 条目: 113005
-# 规则统计: {"DOMAIN": 312, "DOMAIN-SUFFIX": 112603, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
+# 时间: 2026-12-11 11:26
+# 条目: 112994
+# 规则统计: {"DOMAIN": 312, "DOMAIN-SUFFIX": 112592, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
 # 引用:
 #   https://raw.githubusercontent.com/pmkol/easymosdns/rules/china_domain_list.txt
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Direct/Direct.list
@@ -2250,7 +2250,6 @@ DOMAIN-SUFFIX,16838.com
 DOMAIN-SUFFIX,1685188.com
 DOMAIN-SUFFIX,1686888.com
 DOMAIN-SUFFIX,1688.com
-DOMAIN-SUFFIX,1688.xn--unup4y
 DOMAIN-SUFFIX,1688.xn--vhquv
 DOMAIN-SUFFIX,16885.com
 DOMAIN-SUFFIX,16886000.com
@@ -29431,6 +29430,7 @@ DOMAIN-SUFFIX,discuz.vip
 DOMAIN-SUFFIX,discuzfans.net
 DOMAIN-SUFFIX,discuzlab.com
 DOMAIN-SUFFIX,disenjn.com
+DOMAIN-SUFFIX,dishang.com
 DOMAIN-SUFFIX,dishen.com
 DOMAIN-SUFFIX,dishuge.com
 DOMAIN-SUFFIX,dishuizhijia.com
@@ -36068,7 +36068,6 @@ DOMAIN-SUFFIX,ftourcn.com
 DOMAIN-SUFFIX,ftp.pet
 DOMAIN-SUFFIX,ftsafe.com
 DOMAIN-SUFFIX,ftsfund.com
-DOMAIN-SUFFIX,ftsup.com
 DOMAIN-SUFFIX,ftswcc.com
 DOMAIN-SUFFIX,fttrs.com
 DOMAIN-SUFFIX,ftuan.com
@@ -40794,7 +40793,6 @@ DOMAIN-SUFFIX,gxasjn.com
 DOMAIN-SUFFIX,gxawjmy.com
 DOMAIN-SUFFIX,gxaxjy.com
 DOMAIN-SUFFIX,gxaxpc.com
-DOMAIN-SUFFIX,gxb.icu
 DOMAIN-SUFFIX,gxb.io
 DOMAIN-SUFFIX,gxbaichen.com
 DOMAIN-SUFFIX,gxbaidu.net
@@ -60105,6 +60103,7 @@ DOMAIN-SUFFIX,laizhoujob.com
 DOMAIN-SUFFIX,laizi.net
 DOMAIN-SUFFIX,lajoson.com
 DOMAIN-SUFFIX,lakala.com
+DOMAIN-SUFFIX,lakecn.com
 DOMAIN-SUFFIX,lalaba.com
 DOMAIN-SUFFIX,lalavision.com
 DOMAIN-SUFFIX,lalawaimai.com
@@ -62671,7 +62670,6 @@ DOMAIN-SUFFIX,lnldsw.com
 DOMAIN-SUFFIX,lnlib.net
 DOMAIN-SUFFIX,lnlon-zdh.com
 DOMAIN-SUFFIX,lnlotto.com
-DOMAIN-SUFFIX,lnme1q1qa.com
 DOMAIN-SUFFIX,lnmtc.com
 DOMAIN-SUFFIX,lnmu3h.com
 DOMAIN-SUFFIX,lnnoo.com
@@ -76973,8 +76971,6 @@ DOMAIN-SUFFIX,qweather.com
 DOMAIN-SUFFIX,qweather.net
 DOMAIN-SUFFIX,qweatherapi.com
 DOMAIN-SUFFIX,qwebapp.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwerdns.com
 DOMAIN-SUFFIX,qwerhost.com
 DOMAIN-SUFFIX,qwfync.com
@@ -78560,7 +78556,6 @@ DOMAIN-SUFFIX,rsl.cc
 DOMAIN-SUFFIX,rslg-china.com
 DOMAIN-SUFFIX,rsm.download.prss.microsoft.com
 DOMAIN-SUFFIX,rsmods.cc
-DOMAIN-SUFFIX,rsmods.me
 DOMAIN-SUFFIX,rsmods.net
 DOMAIN-SUFFIX,rsnschina.com
 DOMAIN-SUFFIX,rsplcdcs.com
@@ -82032,7 +82027,6 @@ DOMAIN-SUFFIX,shhyanqing.com
 DOMAIN-SUFFIX,shhyhy.com
 DOMAIN-SUFFIX,shhzcj.com
 DOMAIN-SUFFIX,shi-ming.com
-DOMAIN-SUFFIX,shiabank.com
 DOMAIN-SUFFIX,shianzhixuan.com
 DOMAIN-SUFFIX,shibaili.com
 DOMAIN-SUFFIX,shibangchina.com
@@ -88234,7 +88228,6 @@ DOMAIN-SUFFIX,taolx.com
 DOMAIN-SUFFIX,taomanhua.com
 DOMAIN-SUFFIX,taomee.com
 DOMAIN-SUFFIX,taomeixie.com
-DOMAIN-SUFFIX,taomike.com
 DOMAIN-SUFFIX,taoming.com
 DOMAIN-SUFFIX,taomingshi.com
 DOMAIN-SUFFIX,taomingyan.com
@@ -88376,7 +88369,6 @@ DOMAIN-SUFFIX,tazts.com
 DOMAIN-SUFFIX,tb-whatsapp.com
 DOMAIN-SUFFIX,tb.biz
 DOMAIN-SUFFIX,tb.pub
-DOMAIN-SUFFIX,tb4gv2cp5z.com
 DOMAIN-SUFFIX,tb58.net
 DOMAIN-SUFFIX,tbaas.tech
 DOMAIN-SUFFIX,tbadc.com
@@ -89202,7 +89194,6 @@ DOMAIN-SUFFIX,tesoon.com
 DOMAIN-SUFFIX,test-cignacmb.com
 DOMAIN-SUFFIX,test-relay-service.djicdn.com
 DOMAIN-SUFFIX,test.codata.lenovo.com
-DOMAIN-SUFFIX,test.qi.lenovo.com
 DOMAIN-SUFFIX,testbird.com
 DOMAIN-SUFFIX,testcoo.com
 DOMAIN-SUFFIX,testeb.com
@@ -99723,7 +99714,6 @@ DOMAIN-SUFFIX,xianyuwang.com
 DOMAIN-SUFFIX,xianyuyouxi.com
 DOMAIN-SUFFIX,xianzhanget.com
 DOMAIN-SUFFIX,xianzhi.net
-DOMAIN-SUFFIX,xianzhice.com
 DOMAIN-SUFFIX,xianzhid.com
 DOMAIN-SUFFIX,xianzhongwang.com
 DOMAIN-SUFFIX,xianzidaer.com
@@ -101485,7 +101475,6 @@ DOMAIN-SUFFIX,xmfev.com
 DOMAIN-SUFFIX,xmfish.com
 DOMAIN-SUFFIX,xmfls.net
 DOMAIN-SUFFIX,xmfunny.com
-DOMAIN-SUFFIX,xmfxgjzx.com
 DOMAIN-SUFFIX,xmgd.com
 DOMAIN-SUFFIX,xmgdjt.net
 DOMAIN-SUFFIX,xmgouemc.com
