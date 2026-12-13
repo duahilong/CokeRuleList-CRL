@@ -1,8 +1,8 @@
 # 名称: Direct.list
 # 描述: 全球直连规则集，包含本地网络、CFNAT和解除封锁的规则
-# 时间: 2026-12-12 11:45
-# 条目: 112997
-# 规则统计: {"DOMAIN": 312, "DOMAIN-SUFFIX": 112595, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
+# 时间: 2026-12-13 09:29
+# 条目: 112998
+# 规则统计: {"DOMAIN": 312, "DOMAIN-SUFFIX": 112596, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
 # 引用:
 #   https://raw.githubusercontent.com/pmkol/easymosdns/rules/china_domain_list.txt
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Direct/Direct.list
@@ -108147,6 +108147,7 @@ DOMAIN-SUFFIX,z701.com
 DOMAIN-SUFFIX,z7xz.com
 DOMAIN-SUFFIX,z82a3814j5.com
 DOMAIN-SUFFIX,z888.net
+DOMAIN-SUFFIX,z8api.com
 DOMAIN-SUFFIX,z8cqv59kh3ip.com
 DOMAIN-SUFFIX,z8q.cc
 DOMAIN-SUFFIX,z99.biz
