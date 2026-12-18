@@ -1,13 +1,14 @@
 # 名称: GameDownload.list
 # 描述: 直连游戏下载规则集，包含游戏下载服务，SteamCN
-# 时间: 2026-12-17 02:06
+# 时间: 2026-12-18 01:17
 # 条目: 145
-# 规则统计: {"DOMAIN": 62, "DOMAIN-SUFFIX": 83}
+# 规则统计: {"DOMAIN": 63, "DOMAIN-SUFFIX": 82}
 # 引用:
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Game/GameDownload/GameDownload.list
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/SteamCN/SteamCN.list
 #   https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/meta/games-cn.list
 
+DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 DOMAIN,assets1.xboxlive.com
 DOMAIN,assets2.xboxlive.com
 DOMAIN,blizzard.gcdn.cloudn.co.kr
@@ -125,7 +126,6 @@ DOMAIN-SUFFIX,nintendoswitch.com.cn
 DOMAIN-SUFFIX,nn.com
 DOMAIN-SUFFIX,nnbooster.com
 DOMAIN-SUFFIX,oojsq.com
-DOMAIN-SUFFIX,pdl.wow.battlenet.com.cn
 DOMAIN-SUFFIX,qiyou.cn
 DOMAIN-SUFFIX,rmbgame.net
 DOMAIN-SUFFIX,st.dl.bscstorage.net
