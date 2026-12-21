@@ -1,8 +1,8 @@
 # 名称: Ai.list
 # 描述: AI服务规则集，包含AI服务
-# 时间: 2026-12-20 00:35
-# 条目: 316
-# 规则统计: {"IP-CIDR": 2, "DOMAIN": 76, "DOMAIN-SUFFIX": 224, "DOMAIN-KEYWORD": 14}
+# 时间: 2026-12-21 00:58
+# 条目: 324
+# 规则统计: {"IP-CIDR": 2, "DOMAIN": 76, "DOMAIN-SUFFIX": 232, "DOMAIN-KEYWORD": 14}
 # 引用:
 #   https://raw.githubusercontent.com/duahilong/CokeRuleList-CRL/refs/heads/main/Coke-AI.List
 #   https://raw.githubusercontent.com/cmliu/ACL4SSR/refs/heads/main/Clash/Gemini.list
@@ -119,6 +119,7 @@ DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,cerebras.ai
 DOMAIN-SUFFIX,challenges.cloudflare.com
@@ -234,6 +235,9 @@ DOMAIN-SUFFIX,livekit.cloud
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,magnific.com
@@ -298,6 +302,8 @@ DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,talkai.info
@@ -308,6 +314,8 @@ DOMAIN-SUFFIX,tripo3d.ai
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,undetectable.ai
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com

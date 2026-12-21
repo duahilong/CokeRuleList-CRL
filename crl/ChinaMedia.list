@@ -1,8 +1,8 @@
 # 名称: ChinaMedia.list
 # 描述: 中国媒体服务规则集，包含中国媒体服务
-# 时间: 2026-12-20 00:35
-# 条目: 411
-# 规则统计: {"DOMAIN": 67, "DOMAIN-SUFFIX": 252, "DOMAIN-KEYWORD": 2, "IP-CIDR": 55, "IP-CIDR6": 29, "PROCESS-NAME": 6}
+# 时间: 2026-12-21 00:58
+# 条目: 405
+# 规则统计: {"IP-CIDR": 55, "IP-CIDR6": 29, "DOMAIN": 67, "DOMAIN-SUFFIX": 246, "DOMAIN-KEYWORD": 2, "PROCESS-NAME": 6}
 # 引用:
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/ChinaMedia/ChinaMedia.list
 
@@ -210,9 +210,6 @@ DOMAIN-SUFFIX,bilibili.co
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,bilibili.net
 DOMAIN-SUFFIX,bilibili.tv
-DOMAIN-SUFFIX,bilibiligame.cn
-DOMAIN-SUFFIX,bilibiligame.co
-DOMAIN-SUFFIX,bilibiligame.net
 DOMAIN-SUFFIX,bilibilipay.cn
 DOMAIN-SUFFIX,bilibilipay.com
 DOMAIN-SUFFIX,bilicdn1.com
@@ -222,9 +219,6 @@ DOMAIN-SUFFIX,bilicdn4.com
 DOMAIN-SUFFIX,bilicdn5.com
 DOMAIN-SUFFIX,bilicomics.com
 DOMAIN-SUFFIX,biligame.cn
-DOMAIN-SUFFIX,biligame.co
-DOMAIN-SUFFIX,biligame.com
-DOMAIN-SUFFIX,biligame.net
 DOMAIN-SUFFIX,biligo.com
 DOMAIN-SUFFIX,biliimg.com
 DOMAIN-SUFFIX,biliintl.co

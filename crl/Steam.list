@@ -1,8 +1,8 @@
 # 名称: Steam.list
 # 描述: Steam服务规则集，包含Steam服务
-# 时间: 2026-12-20 00:35
-# 条目: 54
-# 规则统计: {"IP-CIDR": 12, "DOMAIN-SUFFIX": 39, "DOMAIN-KEYWORD": 3}
+# 时间: 2026-12-21 00:58
+# 条目: 56
+# 规则统计: {"IP-CIDR": 12, "DOMAIN-SUFFIX": 41, "DOMAIN-KEYWORD": 3}
 # 引用:
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Steam/Steam.list
 
@@ -22,8 +22,10 @@ IP-CIDR,45.121.184.0/24,no-resolve
 DOMAIN-SUFFIX,cdn-ali.content.steamchina.com
 DOMAIN-SUFFIX,cdn-qc.content.steamchina.com
 DOMAIN-SUFFIX,cdn-ws.content.steamchina.com
+DOMAIN-SUFFIX,csgo.wmsj.cn
 DOMAIN-SUFFIX,dl.steam.ksyna.com
 DOMAIN-SUFFIX,dota2.com
+DOMAIN-SUFFIX,dota2.wmsj.cn
 DOMAIN-SUFFIX,edge.steam-dns.top.comcast.net
 DOMAIN-SUFFIX,f3b7q2p3.ssl.hwcdn.net
 DOMAIN-SUFFIX,steam-api.com

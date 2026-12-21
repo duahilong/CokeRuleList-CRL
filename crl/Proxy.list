@@ -1,8 +1,8 @@
 # 名称: Proxy.list
 # 描述: 代理规则集相关规则
-# 时间: 2026-12-20 00:35
-# 条目: 6652
-# 规则统计: {"IP-CIDR": 85, "IP-CIDR6": 1, "DOMAIN": 8, "DOMAIN-SUFFIX": 6542, "DOMAIN-KEYWORD": 16}
+# 时间: 2026-12-21 00:58
+# 条目: 6650
+# 规则统计: {"IP-CIDR": 85, "IP-CIDR6": 1, "DOMAIN": 8, "DOMAIN-SUFFIX": 6540, "DOMAIN-KEYWORD": 16}
 # 引用:
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Proxy/Proxy.list
 
@@ -5178,8 +5178,6 @@ DOMAIN-SUFFIX,sumrando.com
 DOMAIN-SUFFIX,sun1911.com
 DOMAIN-SUFFIX,sundayguardianlive.com
 DOMAIN-SUFFIX,sunmedia.ca
-DOMAIN-SUFFIX,suno.ai
-DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,sunskyforum.com
 DOMAIN-SUFFIX,sunta.com.tw
 DOMAIN-SUFFIX,sunvpn.net
