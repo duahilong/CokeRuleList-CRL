@@ -1,6 +1,6 @@
 # 名称: ChinaMedia.list
 # 描述: 中国媒体服务规则集，包含中国媒体服务
-# 时间: 2026-12-21 00:58
+# 时间: 2026-12-22 03:08
 # 条目: 405
 # 规则统计: {"IP-CIDR": 55, "IP-CIDR6": 29, "DOMAIN": 67, "DOMAIN-SUFFIX": 246, "DOMAIN-KEYWORD": 2, "PROCESS-NAME": 6}
 # 引用:
