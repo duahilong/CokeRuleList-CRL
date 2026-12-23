@@ -1,8 +1,8 @@
 # 名称: Direct.list
 # 描述: 全球直连规则集，包含本地网络、CFNAT和解除封锁的规则
-# 时间: 2026-12-22 03:08
-# 条目: 113115
-# 规则统计: {"DOMAIN": 309, "DOMAIN-SUFFIX": 112716, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
+# 时间: 2026-12-23 01:59
+# 条目: 113118
+# 规则统计: {"DOMAIN": 309, "DOMAIN-SUFFIX": 112719, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
 # 引用:
 #   https://raw.githubusercontent.com/pmkol/easymosdns/rules/china_domain_list.txt
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Direct/Direct.list
@@ -5853,7 +5853,6 @@ DOMAIN-SUFFIX,51yanwang.com
 DOMAIN-SUFFIX,51yes.com
 DOMAIN-SUFFIX,51yey.com
 DOMAIN-SUFFIX,51yhdai.com
-DOMAIN-SUFFIX,51yhzp.com
 DOMAIN-SUFFIX,51yidun.com
 DOMAIN-SUFFIX,51yilu.com
 DOMAIN-SUFFIX,51yip.com
@@ -11309,6 +11308,7 @@ DOMAIN-SUFFIX,aixuedai.com
 DOMAIN-SUFFIX,aixuejun.com
 DOMAIN-SUFFIX,aixuekku.com
 DOMAIN-SUFFIX,aixuetang.com
+DOMAIN-SUFFIX,aixuex8.com
 DOMAIN-SUFFIX,aixuexi.com
 DOMAIN-SUFFIX,aixyy.com
 DOMAIN-SUFFIX,aixzu.com
@@ -32831,6 +32831,7 @@ DOMAIN-SUFFIX,enrz.com
 DOMAIN-SUFFIX,ens4.com
 DOMAIN-SUFFIX,enshide.com
 DOMAIN-SUFFIX,enshijob.com
+DOMAIN-SUFFIX,enshiparking.com
 DOMAIN-SUFFIX,ensignworld.com
 DOMAIN-SUFFIX,enstylement.com
 DOMAIN-SUFFIX,ent001.com
@@ -45597,6 +45598,7 @@ DOMAIN-SUFFIX,hfhs8x.info
 DOMAIN-SUFFIX,hfhuamei.com
 DOMAIN-SUFFIX,hfi-health.com
 DOMAIN-SUFFIX,hfish.net
+DOMAIN-SUFFIX,hfjiyuan.com
 DOMAIN-SUFFIX,hfjnxh.com
 DOMAIN-SUFFIX,hfjscn.com
 DOMAIN-SUFFIX,hfjsj.com
@@ -60562,6 +60564,7 @@ DOMAIN-SUFFIX,lattebank.com
 DOMAIN-SUFFIX,lattecake.com
 DOMAIN-SUFFIX,lattefinance.com
 DOMAIN-SUFFIX,lattice.vip
+DOMAIN-SUFFIX,lattoflex-cn.com
 DOMAIN-SUFFIX,laungee.com
 DOMAIN-SUFFIX,laupqc.com
 DOMAIN-SUFFIX,laurelfilms.com
@@ -64022,7 +64025,6 @@ DOMAIN-SUFFIX,lylhkq.com
 DOMAIN-SUFFIX,lylme.com
 DOMAIN-SUFFIX,lylxjxc.com
 DOMAIN-SUFFIX,lymarathon.com
-DOMAIN-SUFFIX,lymxj.com
 DOMAIN-SUFFIX,lymy1684.com
 DOMAIN-SUFFIX,lyngrhec.sbs
 DOMAIN-SUFFIX,lynjoy.com
@@ -65263,6 +65265,7 @@ DOMAIN-SUFFIX,mcyz.com
 DOMAIN-SUFFIX,mczhihui.com
 DOMAIN-SUFFIX,mczsok.com
 DOMAIN-SUFFIX,mczwlt.net
+DOMAIN-SUFFIX,mczytech.com
 DOMAIN-SUFFIX,mczyz.com
 DOMAIN-SUFFIX,mczz.net
 DOMAIN-SUFFIX,md5ma.com
