@@ -1,8 +1,8 @@
 # 名称: Ai.list
 # 描述: AI服务规则集，包含AI服务
-# 时间: 2026-12-29 04:09
-# 条目: 329
-# 规则统计: {"IP-CIDR": 2, "DOMAIN": 83, "DOMAIN-SUFFIX": 230, "DOMAIN-KEYWORD": 14}
+# 时间: 2026-12-30 02:31
+# 条目: 331
+# 规则统计: {"IP-CIDR": 2, "DOMAIN": 84, "DOMAIN-SUFFIX": 231, "DOMAIN-KEYWORD": 14}
 # 引用:
 #   https://raw.githubusercontent.com/duahilong/CokeRuleList-CRL/refs/heads/main/Coke-AI.List
 #   https://raw.githubusercontent.com/cmliu/ACL4SSR/refs/heads/main/Clash/Gemini.list
@@ -94,6 +94,7 @@ DOMAIN,self.events.data.microsoft.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,services.bingapis.com
 DOMAIN,static.cloudflareinsights.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
@@ -305,6 +306,7 @@ DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai
