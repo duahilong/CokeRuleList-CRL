@@ -1,8 +1,8 @@
 # 名称: GameDownload.list
 # 描述: 直连游戏下载规则集，包含游戏下载服务，SteamCN
-# 时间: 2027-01-01 02:31
-# 条目: 458
-# 规则统计: {"DOMAIN": 65, "DOMAIN-SUFFIX": 393}
+# 时间: 2027-01-02 02:29
+# 条目: 460
+# 规则统计: {"DOMAIN": 65, "DOMAIN-SUFFIX": 395}
 # 引用:
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Game/GameDownload/GameDownload.list
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/SteamCN/SteamCN.list
@@ -230,6 +230,7 @@ DOMAIN-SUFFIX,htjsq.mobi
 DOMAIN-SUFFIX,huanle.com
 DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,hypergryph.cn
 DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,hypergryph.com.cn
@@ -282,6 +283,7 @@ DOMAIN-SUFFIX,mahjongcup.net
 DOMAIN-SUFFIX,mail4399.com
 DOMAIN-SUFFIX,maimai.wahlap.com
 DOMAIN-SUFFIX,maindown4399.com
+DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,mariokart.cn
 DOMAIN-SUFFIX,mariokart.com.cn
 DOMAIN-SUFFIX,me4399.com

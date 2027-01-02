@@ -1,8 +1,8 @@
 # 名称: Direct.list
 # 描述: 全球直连规则集，包含本地网络、CFNAT和解除封锁的规则
-# 时间: 2027-01-01 02:31
-# 条目: 113558
-# 规则统计: {"DOMAIN": 309, "DOMAIN-SUFFIX": 113159, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
+# 时间: 2027-01-02 02:29
+# 条目: 113556
+# 规则统计: {"DOMAIN": 309, "DOMAIN-SUFFIX": 113157, "DOMAIN-KEYWORD": 47, "PROCESS-NAME": 43}
 # 引用:
 #   https://raw.githubusercontent.com/pmkol/easymosdns/rules/china_domain_list.txt
 #   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Direct/Direct.list
@@ -49730,7 +49730,6 @@ DOMAIN-SUFFIX,hyhqjt.com
 DOMAIN-SUFFIX,hyhro.com
 DOMAIN-SUFFIX,hyhscm.com
 DOMAIN-SUFFIX,hyht.fun
-DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,hyhuo.com
 DOMAIN-SUFFIX,hyhxt.net
 DOMAIN-SUFFIX,hyhy.cc
@@ -65063,7 +65062,6 @@ DOMAIN-SUFFIX,manhuang.org
 DOMAIN-SUFFIX,manhuapi.com
 DOMAIN-SUFFIX,manhuatai.com
 DOMAIN-SUFFIX,manjiwang.com
-DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,mankebao.com
 DOMAIN-SUFFIX,mankewenxue.cc
 DOMAIN-SUFFIX,manlaxy.com
